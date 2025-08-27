@@ -1,0 +1,26 @@
+{
+  "appId": "com.pakistanskillconnect.app",
+  "appName": "Pakistan Skill Connect",
+  "webDir": "dist",
+  "server": {
+    "url": "https://209e2981-400c-4bc6-8f03-1927ceb3b6e0.lovableproject.com?forceHideBadge=true",
+    "cleartext": true
+  },
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#ffffff",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false,
+      "splashFullScreen": true,
+      "splashImmersive": true
+    },
+    "Keyboard": {
+      "resize": "body",
+      "style": "dark",
+      "resizeOnFullScreen": true
+    }
+  }
+}
